@@ -47,10 +47,11 @@
     margin: auto;
     font-size: 20px;
 }
-.container .correto{
-    background: #FFEBEB;
+.correct{
+    background: #dffff2;
     border-color: #00d397;
 }
+
 .container .wrong{
     background: #FFEBEB;
     border-color: #FF4A4A;
